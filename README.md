@@ -19,8 +19,6 @@ Cada caso es un archivo en [`src/content/case-studies/`](src/content/case-studie
 2. Agregalo a `registry` en [`index.ts`](src/content/case-studies/index.ts). Ese orden define el listado y los links anterior/siguiente.
 3. Completá solo lo confirmado: los campos opcionales y las secciones vacías no se muestran.
 
-[`template-sample.ts`](src/content/case-studies/template-sample.ts) usa todos los bloques disponibles. No describe un proyecto real y no debe publicarse.
-
 **Revisar borradores**: con `npm run dev`, en `/es/case-studies` y `/en/case-studies`. Los borradores no existen en `npm run build`, ni siquiera en las previews de Vercel. Si el repositorio es público, el archivo sí se puede leer en GitHub.
 
 **Publicar**: cambiá `status` a `"published"` y, si querés, agregá `publishedAt`. Con `featured: true` también aparece en la página principal. El listado, el menú y el sitemap se actualizan solos. Si un proyecto de `copy.ts` tiene ese slug en `replacedBy`, deja de mostrarse.

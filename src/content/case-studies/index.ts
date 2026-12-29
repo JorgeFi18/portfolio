@@ -1,10 +1,11 @@
 import { aiCopilot } from "@/content/case-studies/ai-copilot";
-import { templateSample } from "@/content/case-studies/template-sample";
+import { headlessMarketplace } from "@/content/case-studies/headless-marketplace";
+import { microfrontendMigration } from "@/content/case-studies/microfrontend-migration";
 import type { CaseStudy } from "@/content/case-studies/types";
 import type { Locale } from "@/lib/locale";
 
 // Display order: listing, homepage, and previous/next links follow it.
-const registry: CaseStudy[] = [aiCopilot, templateSample];
+const registry: CaseStudy[] = [aiCopilot, headlessMarketplace, microfrontendMigration];
 
 const showDrafts = process.env.NODE_ENV === "development";
 

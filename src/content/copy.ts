@@ -95,7 +95,7 @@ const es = {
       highlights: [
         "Propuse e impulsé el AI Copilot: hablé con ventas y clientes para entender el problema, y diseñé e implementé los flujos con LLMs. Ayudó a generar upgrades de suscripción y ventas de complementos pagos.",
         "Diseñé backend serverless e integraciones de API con TypeScript, Node.js, AWS Lambda y API Gateway. En Python desarrollé procesos serverless, scripts y microservicios en Flask.",
-        "Lideré la migración progresiva a microfrontends con Module Federation. Cada equipo pudo desplegar por su cuenta y la frecuencia de despliegue se duplicó, aproximadamente.",
+        "Lideré la migración progresiva a microfrontends con Module Federation. Cada equipo pudo desplegar por su cuenta y la frecuencia de despliegue aumentó unas diez veces, según nuestra estimación.",
         "Tuve a cargo a unos ocho ingenieros en varios equipos, en trabajo directo con el CTO, producto, ventas y clientes.",
       ],
       stack: ["TypeScript", "Node.js", "AWS Lambda", "API Gateway", "Vercel AI SDK", "Module Federation", "Python"],
@@ -148,6 +148,7 @@ const es = {
     details: "Datos del proyecto",
     metrics: "Resultados principales",
     company: "Empresa",
+    product: "Producto",
     role: "Rol",
     period: "Período",
     domain: "Área",
@@ -198,7 +199,7 @@ const es = {
     },
     {
       title: "Microfrontends y serverless",
-      replacedBy: "microfrontend-architecture",
+      replacedBy: "microfrontend-migration",
       icon: "layers" as IconName,
       context: "Cliengo · 2021 — 2025",
       summary:
@@ -507,7 +508,7 @@ const en = {
       highlights: [
         "I proposed and helped drive the AI Copilot: I talked with sales and customers to understand the problem, then designed and built the LLM workflows. It helped generate subscription upgrades and paid add-on sales.",
         "I designed serverless backends and API integrations with TypeScript, Node.js, AWS Lambda, and API Gateway. In Python I built serverless processes, scripts, and Flask microservices.",
-        "I led the progressive migration to microfrontends with Module Federation. Each squad could deploy on its own, and deployment frequency roughly doubled.",
+        "I led the progressive migration to microfrontends with Module Federation. Each squad could deploy on its own, and we estimate deployment frequency increased about tenfold.",
         "I was responsible for about eight engineers across several squads, working directly with the CTO, product, sales, and customers.",
       ],
       stack: ["TypeScript", "Node.js", "AWS Lambda", "API Gateway", "Vercel AI SDK", "Module Federation", "Python"],
@@ -560,6 +561,7 @@ const en = {
     details: "Project details",
     metrics: "Key results",
     company: "Company",
+    product: "Product",
     role: "Role",
     period: "Period",
     domain: "Domain",
@@ -609,7 +611,7 @@ const en = {
     },
     {
       title: "Microfrontends and serverless",
-      replacedBy: "microfrontend-architecture",
+      replacedBy: "microfrontend-migration",
       icon: "layers" as IconName,
       context: "Cliengo · 2021 — 2025",
       summary:

@@ -68,6 +68,8 @@ export type Block =
       rows: string[][];
       caption?: string;
     }
+  /** Milestones in order. `date` is free text, so it can be approximate. */
+  | { type: "timeline"; title: string; items: { date: string; title: string; text?: string }[] }
   | { type: "chat"; chat: ChatIllustration }
   | { type: "diagram"; diagram: Diagram }
   | { type: "image"; src: StaticImageData; alt: string; caption?: string };
@@ -108,6 +110,8 @@ export type CaseStudy = {
   featured?: boolean;
   classification: "production" | "personal";
   company?: string;
+  /** The product's public name, when it differs from the company. */
+  product?: string;
   technologies: string[];
   cover?: StaticImageData;
   /** ISO dates, used in the structured data. */

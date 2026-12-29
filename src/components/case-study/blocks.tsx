@@ -22,6 +22,8 @@ export function ArticleBlock({ block, copy }: { block: Block; copy: Copy }) {
       return <BeforeAfter block={block} copy={copy} />;
     case "table":
       return <DataTable block={block} />;
+    case "timeline":
+      return <Timeline block={block} />;
     case "chat":
       return <ChatFigure chat={block.chat} />;
     case "diagram":
@@ -141,6 +143,27 @@ function DataTable({ block }: { block: Of<"table"> }) {
         </tbody>
       </table>
       {block.caption ? <figcaption className="mt-3 text-sm text-muted">{block.caption}</figcaption> : null}
+    </figure>
+  );
+}
+
+function Timeline({ block }: { block: Of<"timeline"> }) {
+  return (
+    <figure>
+      <figcaption className="mb-4 text-base font-medium">{block.title}</figcaption>
+      <ol className="ml-1.5 space-y-6 border-l border-line">
+        {block.items.map((item) => (
+          <li key={item.title} className="relative pl-6">
+            <span
+              className="absolute top-1.5 -left-[6.5px] size-3 rounded-full border-2 border-accent bg-paper"
+              aria-hidden="true"
+            />
+            <p className="text-sm text-muted">{item.date}</p>
+            <p className="font-medium">{item.title}</p>
+            {item.text ? <p className="text-base text-muted">{item.text}</p> : null}
+          </li>
+        ))}
+      </ol>
     </figure>
   );
 }

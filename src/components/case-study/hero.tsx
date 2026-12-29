@@ -75,6 +75,7 @@ function ProjectMetadata({ study, copy, locale }: { study: CaseStudy; copy: Copy
   const labels = copy.caseStudies;
   const rows = [
     { label: labels.company, value: study.company },
+    { label: labels.product, value: study.product },
     { label: labels.role, value: content.role },
     { label: labels.period, value: content.period },
     { label: labels.domain, value: content.domain },
