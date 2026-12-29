@@ -40,7 +40,10 @@ export function Hero({ copy }: { copy: Copy }) {
               <span style={delay(320)}>{lastName.join(" ")}</span>
             </span>
           </h1>
-          <p className="intro mt-8 max-w-xl text-xl leading-relaxed text-ink md:text-2xl" style={delay(520)}>
+          <p className="intro mt-6 font-serif text-2xl leading-tight text-ink md:text-3xl" style={delay(440)}>
+            {copy.profile.title}
+          </p>
+          <p className="intro mt-6 max-w-xl text-xl leading-relaxed text-ink md:text-2xl" style={delay(520)}>
             {copy.profile.summary}
           </p>
           <p className="intro mt-5 max-w-xl text-lg leading-relaxed text-muted" style={delay(560)}>

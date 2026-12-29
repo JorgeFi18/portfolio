@@ -32,10 +32,10 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         <Hero copy={copy} />
         <Marquee copy={copy} />
         <Experience copy={copy} />
-        <Projects copy={copy} />
+        <Projects copy={copy} locale={lang} />
         <Code copy={copy} />
-        <Community copy={copy} />
         <Skills copy={copy} />
+        <Community copy={copy} />
         <Scope copy={copy} />
       </main>
       <Contact copy={copy} />

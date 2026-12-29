@@ -4,10 +4,16 @@ import { ScrollProgress } from "@/components/scroll-progress";
 import { ThemeToggle } from "@/components/theme-toggle";
 import type { Copy } from "@/content/copy";
 import { profile } from "@/content/profile";
-import { sectionAnchors } from "@/lib/i18n";
+import { navItems, sectionAnchors } from "@/lib/i18n";
 import type { Locale } from "@/lib/locale";
 
-export function Header({ copy, locale }: { copy: Copy; locale: Locale }) {
+type NavItem = { href: string; label: string };
+
+// `path` is the page after the locale, such as "/case-studies". Empty on the homepage.
+export function Header({ copy, locale, path = "" }: { copy: Copy; locale: Locale; path?: string }) {
+  const onHome = path === "";
+  const items = navItems(locale, onHome);
+
   return (
     <header className="sticky top-0 z-20 border-b border-line/80 bg-paper/90 backdrop-blur-md">
       <a
@@ -19,19 +25,20 @@ export function Header({ copy, locale }: { copy: Copy; locale: Locale }) {
       <div className="mx-auto max-w-5xl px-6 py-4">
         <div className="flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <MobileMenu copy={copy} />
-            <a href={`#${copy.sections.hero}`} className="font-serif text-lg tracking-tight text-ink">
+            <MobileMenu copy={copy} items={items} />
+            <a href={onHome ? `#${copy.sections.hero}` : `/${locale}`} className="font-serif text-lg tracking-tight text-ink">
               {profile.name}
             </a>
           </div>
           <div className="flex items-center gap-2.5 sm:gap-5">
-            <nav aria-label={copy.ui.navLabel} className="hidden gap-x-4 md:flex lg:gap-x-5">
-              <NavLinks copy={copy} />
+            <nav aria-label={copy.ui.navLabel} className="hidden gap-x-5 lg:flex">
+              <NavLinks items={items} />
             </nav>
             <LanguageSwitch
               locale={locale}
               label={copy.ui.language}
-              anchors={{ es: sectionAnchors("es"), en: sectionAnchors("en") }}
+              path={path}
+              anchors={onHome ? { es: sectionAnchors("es"), en: sectionAnchors("en") } : undefined}
             />
             <ThemeToggle toDark={copy.ui.themeToDark} toLight={copy.ui.themeToLight} />
           </div>
@@ -42,8 +49,8 @@ export function Header({ copy, locale }: { copy: Copy; locale: Locale }) {
   );
 }
 
-function NavLinks({ copy }: { copy: Copy }) {
-  return copy.nav.map((item) => (
+function NavLinks({ items }: { items: NavItem[] }) {
+  return items.map((item) => (
     <a
       key={item.href}
       href={item.href}
