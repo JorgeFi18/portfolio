@@ -4,7 +4,13 @@ import { Menu, X } from "lucide-react";
 import { useEffect, useId, useState } from "react";
 import type { Copy } from "@/content/copy";
 
-export function MobileMenu({ copy }: { copy: Copy }) {
+export function MobileMenu({
+  copy,
+  items,
+}: {
+  copy: Copy;
+  items: { href: string; label: string }[];
+}) {
   const [open, setOpen] = useState(false);
   const menuId = useId();
 
@@ -18,7 +24,7 @@ export function MobileMenu({ copy }: { copy: Copy }) {
   }, [open]);
 
   return (
-    <div className="md:hidden">
+    <div className="lg:hidden">
       <button
         type="button"
         onClick={() => setOpen((prev) => !prev)}
@@ -47,7 +53,7 @@ export function MobileMenu({ copy }: { copy: Copy }) {
             className="absolute inset-x-0 top-full border-b border-line bg-paper px-6 py-4 shadow-[0_18px_36px_-18px_rgb(38_38_38/0.35)]"
           >
             <ul className="divide-y divide-line/60">
-              {copy.nav.map((item, index) => (
+              {items.map((item, index) => (
                 <li key={item.href}>
                   <a
                     href={item.href}

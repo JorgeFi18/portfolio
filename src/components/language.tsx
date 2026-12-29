@@ -7,11 +7,14 @@ const languageNames: Record<Locale, string> = { es: "Español", en: "English" };
 export function LanguageSwitch({
   locale,
   label,
+  path = "",
   anchors,
 }: {
   locale: Locale;
   label: string;
-  anchors: Record<Locale, string[]>;
+  path?: string;
+  /** Localized section ids. Without them, the ids are the same in both languages. */
+  anchors?: Record<Locale, string[]>;
 }) {
   return (
     <div
@@ -24,7 +27,7 @@ export function LanguageSwitch({
         return (
           <a
             key={code}
-            href={`/${code}`}
+            href={`/${code}${path}`}
             hrefLang={code}
             lang={code}
             aria-current={active ? "true" : undefined}
@@ -35,9 +38,9 @@ export function LanguageSwitch({
                 return;
               }
               const hash = window.location.hash.slice(1);
-              const index = anchors[locale].indexOf(hash);
-              if (index < 0) return;
-              event.currentTarget.href = `/${code}#${anchors[code][index]}`;
+              const index = anchors ? anchors[locale].indexOf(hash) : -1;
+              const target = anchors ? anchors[code][index] : hash;
+              if (target) event.currentTarget.href = `/${code}${path}#${target}`;
             }}
             className={`inline-flex items-center justify-center px-2.5 uppercase transition-colors ${
               active ? "bg-ink text-paper" : "text-muted hover:text-ink"

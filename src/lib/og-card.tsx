@@ -3,7 +3,18 @@ import { ImageResponse } from "next/og";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-export function OgCard({ role, tagline }: { role: string; tagline: string }) {
+export function OgCard({
+  role,
+  tagline,
+  title = "Jorge Figueroa",
+}: {
+  role: string;
+  tagline: string;
+  title?: string;
+}) {
+  // Longer titles, such as case studies, need a smaller size to fit the card.
+  const titleSize = title.length > 20 ? 68 : 92;
+
   return new ImageResponse(
     (
       <div
@@ -30,8 +41,8 @@ export function OgCard({ role, tagline }: { role: string; tagline: string }) {
           {role}
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ display: "flex", fontSize: 92, lineHeight: 0.95 }}>
-            Jorge Figueroa
+          <div style={{ display: "flex", fontSize: titleSize, lineHeight: title.length > 20 ? 1.1 : 0.95 }}>
+            {title}
           </div>
           <div
             style={{

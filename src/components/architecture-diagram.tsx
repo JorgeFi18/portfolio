@@ -10,6 +10,7 @@ import {
   Wrench,
   type LucideIcon,
 } from "lucide-react";
+import { DiagramLegend } from "@/components/diagram-legend";
 import type { Copy } from "@/content/copy";
 import { delay } from "@/lib/motion";
 
@@ -133,22 +134,7 @@ export function ArchitectureDiagram({ copy }: { copy: Copy }) {
       </div>
 
       <figcaption className="intro-fade mt-5 text-center text-sm text-muted" style={delay(1200)}>
-        <span className="mb-3 flex flex-wrap justify-center gap-x-5 gap-y-1 text-xs">
-          {(Object.keys(strokes) as EdgeKind[]).map((kind) => (
-            <span key={kind} className="inline-flex items-center gap-2">
-              <svg viewBox="0 0 28 4" className="h-1 w-7" aria-hidden="true">
-                <path
-                  d="M2 2 L26 2"
-                  stroke="currentColor"
-                  strokeWidth={kind === "agent" ? 3 : 1.5}
-                  strokeDasharray={kind === "sync" ? undefined : kind === "async" ? "4 3" : "0.1 6"}
-                  strokeLinecap={kind === "agent" ? "round" : undefined}
-                />
-              </svg>
-              {diagram.legend[kind]}
-            </span>
-          ))}
-        </span>
+        <DiagramLegend kinds={["sync", "async", "agent"]} labels={diagram.legend} className="mb-3 justify-center" />
         {diagram.caption}
       </figcaption>
     </figure>
