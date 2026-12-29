@@ -6,6 +6,7 @@ const sectionKeys = [
   "hero",
   "experience",
   "projects",
+  "code",
   "community",
   "skills",
   "scope",

@@ -12,5 +12,5 @@ export default async function OpenGraphImage({
 }) {
   const { lang } = await params;
   const copy = dictionaries[isLocale(lang) ? lang : "es"];
-  return OgCard({ role: copy.profile.role, tagline: copy.meta.ogTagline });
+  return OgCard({ role: copy.profile.title, tagline: copy.meta.ogTagline });
 }

@@ -4,10 +4,10 @@ Sitio personal para compartir en el CV.
 
 ## Dónde editar
 
-- [`src/content/copy.ts`](src/content/copy.ts): todos los textos en español (`es`) e inglés (`en`). Ambos objetos deben tener la misma forma; TypeScript avisa si falta una clave en inglés.
+- [`src/content/copy.ts`](src/content/copy.ts): todos los textos en español (`es`) e inglés (`en`). Ambos objetos deben tener la misma forma; TypeScript avisa si falta una clave en inglés. La ubicación, el título profesional, los repositorios públicos y los textos del diagrama también están ahí.
 
 El sitio vive en `/es` y `/en`. Entrar a `/` redirige según el idioma del navegador, y la última elección queda en una cookie. Cada página declara la otra con `hreflang`.
-- [`src/content/profile.ts`](src/content/profile.ts): nombre, contacto (`email`, `linkedin`, `github`, `location`), empresas y la tira de tecnologías. Los campos vacíos no se muestran.
+- [`src/content/profile.ts`](src/content/profile.ts): nombre, contacto (`email`, `linkedin`, `github`), empresas y la tira de tecnologías. Los campos vacíos no se muestran.
 
 ## Desarrollo
 

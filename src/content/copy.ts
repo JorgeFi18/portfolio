@@ -6,11 +6,11 @@ export type { Locale };
 
 const es = {
   meta: {
-    title: "Jorge Figueroa · Liderazgo de ingeniería, arquitectura y speaker",
+    title: "Jorge Figueroa · Arquitecto de software y líder técnico",
     description:
-      "Portfolio de Jorge Figueroa. Liderazgo de ingeniería y equipos, arquitectura, backend en Node.js, Go, Python y .NET, adopción de IA y speaker en AWS Guatemala. Más de 10 años en productos web.",
+      "Portfolio de Jorge Figueroa, arquitecto de software y líder técnico. Más de 10 años diseñando y construyendo productos: frontend, backend distribuido, arquitectura en AWS e IA aplicada.",
     ogLocale: "es_LA",
-    ogTagline: "Liderazgo de equipos, arquitectura, IA y comunidad",
+    ogTagline: "Arquitectura de software · Ingeniería · Liderazgo técnico",
   },
   ui: {
     skip: "Saltar al contenido",
@@ -20,7 +20,6 @@ const es = {
     contact: "Contacto",
     experienceAt: "Experiencia en",
     technologies: "Tecnologías",
-    current: "Actual",
     copyEmail: "Copiar email",
     copied: "Copiado",
     themeToDark: "Activar modo oscuro",
@@ -37,6 +36,7 @@ const es = {
   nav: [
     { href: "#experiencia", label: "Experiencia" },
     { href: "#proyectos", label: "Proyectos" },
+    { href: "#codigo", label: "Código" },
     { href: "#comunidad", label: "Comunidad" },
     { href: "#skills", label: "Skills" },
     { href: "#contacto", label: "Contacto" },
@@ -46,42 +46,46 @@ const es = {
     hero: "inicio",
     experience: "experiencia",
     projects: "proyectos",
+    code: "codigo",
     community: "comunidad",
     skills: "skills",
     scope: "alcance",
     contact: "contacto",
   },
   profile: {
-    role: "Liderazgo de ingeniería · Arquitectura · Speaker",
+    title: "Arquitecto de software y líder técnico",
+    tagline: "Arquitectura de software · Ingeniería · Liderazgo técnico",
     location: "Ciudad de Guatemala, Guatemala",
     summary:
-      "Más de 10 años en productos web, con backend en Node.js, Go, Python y .NET. Lidero equipos alineando objetivos con producto, diseño y operaciones, defino arquitectura e impulso IA — y comparto lo aprendido como speaker y divulgador.",
+      "Diseño, construyo y escalo productos de software, combinando ingeniería a fondo con visión de producto y liderazgo técnico.",
+    detail:
+      "En más de 10 años he construido arquitecturas de frontend escalables, sistemas de backend distribuidos y soluciones cloud-native en AWS, y he llevado IA a productos reales. Me importa construir el producto correcto, tomar buenas decisiones técnicas y superar las expectativas.",
     availability:
-      "Abierto a roles de Engineering Management, liderazgo técnico, arquitectura de sistemas y productos con IA.",
+      "Abierto a roles de arquitectura de software, liderazgo técnico, ingeniería backend y fullstack senior, productos con IA y Engineering Management.",
   },
   facts: [
     { label: "Trayectoria", value: "10+ años" },
-    { label: "Liderazgo", value: "Equipos y arquitectura" },
+    { label: "Liderazgo", value: "Equipos de hasta 12" },
     { label: "Comunidad", value: "Speaker · AWS Guatemala" },
   ],
   experience: {
     title: "Experiencia",
-    intro: "De la interfaz al sistema completo: arquitectura, servidor y adopción de IA.",
+    intro: "Lo que diseñé, construí y lideré, y lo que cambió como resultado.",
   },
   jobs: [
     {
-      period: "Ago 2025 — Actualidad",
+      period: "Ago 2025 — Nov 2026",
       role: "Líder técnico",
       company: "Itti",
-      current: true,
       highlights: [
-        "Lidero un ecommerce headless en Next.js con multi-zone. La arquitectura va del diagrama a producción.",
-        "El BFF está en Node.js y los microservicios en Go. Con Python armé procesos serverless y scripts. Sobre lo que ya corre, diagnostico rendimiento y costos.",
-        "Acompaño a un equipo multidisciplinario en calidad, seguridad, SEO y visibilidad en buscadores generativos.",
-        "Investigo y divulgo para que el equipo automatice con MCP. Di talleres sobre MCP como herramientas de desarrollo (DevTools y Checkmarx), armé la revisión de PRs con IA y configuré templates con skills y rules. Trabajo con desarrollo guiado por especificaciones (constitution y guías) y Claude Code en el día a día.",
-        "Integré modelos de Gemini, OpenAI y Anthropic para ampliar lo que el producto puede hacer.",
+        "Diseñé y ayudé a construir desde cero un marketplace headless: Next.js con multi-zone, un BFF en Node.js, microservicios en Go y AWS. La primera versión llegó a producción en unos cinco meses.",
+        "Lideré un equipo multidisciplinario de 12 personas y lo acompañé en calidad, seguridad y SEO técnico.",
+        "Integré proveedores de pago, logística y verificación de identidad, y diagnostiqué fallas, rendimiento y costos en producción.",
+        "Reduje cerca de un 50% el costo de infraestructura de bases de datos al migrar de DocumentDB a DynamoDB solo las cargas que lo justificaban.",
+        "Ayudé a diseñar e implementar la moderación de publicaciones con IA, en Python y AWS Lambda. Redujo cerca de un 80% el trabajo operativo manual.",
+        "Di talleres de MCP, armé la revisión de PRs con IA y dejé templates con skills y rules para que el equipo trabajara con desarrollo guiado por especificaciones.",
       ],
-      stack: ["Next.js", "Node.js", "Go", "Python", "MCP", "Claude Code"],
+      stack: ["Next.js", "Node.js", "Go", "Python", "AWS", "DynamoDB", "MCP"],
     },
     {
       period: "Abr 2021 — Ago 2025",
@@ -89,11 +93,12 @@ const es = {
       company: "Cliengo",
       trajectory: "Senior frontend, frontend architect y solutions architect",
       highlights: [
-        "Definí la arquitectura de frontend e impulsé microfrontends con Module Federation, para que cada equipo desplegara a producción sin quedar trabado por el resto.",
-        "Diseñé soluciones serverless e integré IA en el producto, para ampliar lo que podía hacer sin concentrarlo en un solo sistema.",
-        "En Python desarrollé procesos serverless, scripts y microservicios en Flask.",
+        "Propuse e impulsé el AI Copilot: hablé con ventas y clientes para entender el problema, y diseñé e implementé los flujos con LLMs. Ayudó a generar upgrades de suscripción y ventas de complementos pagos.",
+        "Diseñé backend serverless e integraciones de API con TypeScript, Node.js, AWS Lambda y API Gateway. En Python desarrollé procesos serverless, scripts y microservicios en Flask.",
+        "Lideré la migración progresiva a microfrontends con Module Federation. Cada equipo pudo desplegar por su cuenta y la frecuencia de despliegue se duplicó, aproximadamente.",
+        "Tuve a cargo a unos ocho ingenieros en varios equipos, en trabajo directo con el CTO, producto, ventas y clientes.",
       ],
-      stack: ["Module Federation", "Microfrontends", "Serverless", "Python", "Flask", "IA"],
+      stack: ["TypeScript", "Node.js", "AWS Lambda", "API Gateway", "Vercel AI SDK", "Module Federation", "Python"],
     },
     {
       period: "Oct 2020 — Abr 2021",
@@ -135,9 +140,9 @@ const es = {
     {
       title: "Ecommerce headless",
       icon: "commerce" as IconName,
-      context: "Itti · 2025 — Actualidad",
+      context: "Itti · 2025 — 2026",
       summary:
-        "Storefront separado del backend. Next.js con multi-zone, BFF en Node.js y microservicios en Go. La arquitectura se define en el diagrama y se sostiene en producción, con diagnóstico de rendimiento y costos.",
+        "Storefront separado del backend. Next.js con multi-zone, BFF en Node.js y microservicios en Go. Llevé la arquitectura del diagrama a producción y la sostuve con diagnóstico de rendimiento y costos.",
       stack: ["Next.js", "Multi-zone", "Node.js", "Go"],
     },
     {
@@ -165,6 +170,45 @@ const es = {
       stack: ["React", "Node.js", "Contentful"],
       href: "https://www.telus.com",
       hrefLabel: "Ver telus.com",
+    },
+  ],
+  codeSection: {
+    title: "Código público",
+    intro:
+      "Proyectos personales y demos técnicas que puedes leer y ejecutar. No son sistemas comerciales en producción.",
+    problem: "Problema",
+    architecture: "Arquitectura",
+    decision: "Decisión clave",
+    repoLabel: "Ver en GitHub",
+    moreLabel: "Más en GitHub",
+  },
+  repos: [
+    {
+      name: "quote-desk-mcp",
+      kind: "Proyecto personal",
+      problem:
+        "Un vendedor quiere preguntarle a un cliente de IA por qué una cotización está trabada y moverla, sin que la IA vea datos ajenos ni se salte la aprobación.",
+      architecture:
+        "Servidor MCP sobre HTTP, sin estado, frente a PostgreSQL. Expone tres herramientas acotadas: buscar, leer y enviar a aprobación.",
+      decision:
+        "Los permisos, las reglas y la auditoría los aplica el servidor, no las instrucciones del modelo. Ninguna herramienta puede aprobar.",
+      note: "Para uso local, con datos ficticios.",
+      stack: ["TypeScript", "Node.js", "MCP", "PostgreSQL", "Docker"],
+      href: "https://github.com/JorgeFi18/quote-desk-mcp",
+    },
+    {
+      name: "aws-cd-chatbot-backend",
+      kind: "Demo de charla",
+      problem:
+        "Mostrar en vivo, con poco código, cómo conectar un chat en tiempo real con un agente de Amazon Bedrock.",
+      architecture:
+        "Servidor Express con Socket.IO que recibe cada mensaje, invoca al agente de Bedrock y devuelve la respuesta al chat.",
+      decision:
+        "Un mismo identificador de sesión une la sala del socket con la sesión del agente, y los errores del agente llegan al usuario como mensaje.",
+      note: "",
+      stack: ["JavaScript", "Node.js", "Express", "Socket.IO", "Amazon Bedrock"],
+      href: "https://github.com/JorgeFi18/aws-cd-chatbot-backend",
+      talk: { id: "aws-2024" as TalkId, label: "Ver la charla" },
     },
   ],
   communitySection: {
@@ -219,69 +263,53 @@ const es = {
   ],
   skillsSection: {
     title: "Skills",
-    intro:
-      "Arquitectura, servidor, IA, liderazgo de equipos y la forma en que se construye el producto.",
+    intro: "Cuatro áreas que se complementan. En cada una, lo principal va primero.",
   },
   skillGroups: [
     {
-      label: "Arquitectura",
-      icon: "architecture" as IconName,
-      items: ["Del diagrama a producción", "Rendimiento", "Costos", "Sistemas distribuidos"],
-    },
-    {
-      label: "Servidor",
-      icon: "server" as IconName,
-      items: [
-        "Node.js",
-        "Express",
-        "Go",
-        "Python",
-        "FastAPI",
-        "Django",
-        "Flask",
-        ".NET",
-        "ASP.NET Core",
-        "Entity Framework",
-        "Microservicios",
-      ],
-    },
-    {
-      label: "IA",
-      icon: "ai" as IconName,
-      items: ["Gemini", "OpenAI", "Anthropic", "Claude Code", "SDD"],
-    },
-    {
-      label: "DX",
-      icon: "dx" as IconName,
-      items: ["MCP", "Claude Code", "Templates", "Guías para aplicaciones agénticas"],
-    },
-    {
-      label: "Frontend",
+      label: "Ingeniería frontend",
       icon: "frontend" as IconName,
-      items: ["React", "Next.js", "TypeScript", "Vue", "Angular"],
-    },
-    {
-      label: "Datos y cloud",
-      icon: "data" as IconName,
-      items: [
-        "PostgreSQL",
-        "MySQL",
-        "MongoDB",
-        "Redis",
-        "AWS Amplify",
-        "Lambda",
-        "S3",
-        "Azure (bases de datos)",
+      statement: "Arquitecturas que varios equipos pueden hacer crecer, con atención a quien usa el producto.",
+      groups: [
+        { label: "Base", items: ["React", "Next.js", "TypeScript"] },
+        { label: "También", items: ["Vue", "Angular"] },
+        { label: "Arquitectura", items: ["Microfrontends", "Module Federation", "Next.js multi-zone"] },
+        { label: "Productos", items: ["Ecommerce headless", "CMS", "Dashboards", "Back-office", "Onboarding y KYC"] },
+        { label: "Calidad", items: ["Design systems", "Accesibilidad", "Rendimiento", "SEO técnico"] },
       ],
     },
     {
-      label: "Management y liderazgo",
-      icon: "management" as IconName,
-      items: [
-        "Liderazgo de equipos",
-        "Alineación de objetivos individuales",
-        "Mentoría y desarrollo de carrera",
-        "Coordinación con Producto, Diseño y Operaciones",
+      label: "Ingeniería backend",
+      icon: "server" as IconName,
+      statement: "APIs y servicios que se entienden, se integran y se pueden diagnosticar cuando algo falla.",
+      groups: [
+        { label: "Base", items: ["Node.js", "TypeScript", "Go"] },
+        { label: "Procesos serverless", items: ["Python"] },
+        { label: "Arquitectura", items: ["APIs REST", "BFF", "Microservicios", "Sistemas distribuidos"] },
+        { label: "Integración", items: ["Autenticación y autorización", "Webhooks", "Flujos asíncronos", "Manejo de fallas"] },
+        { label: "Datos", items: ["PostgreSQL", "MongoDB", "DynamoDB", "DocumentDB", "Redis"] },
+      ],
+    },
+    {
+      label: "Arquitectura cloud",
+      icon: "cloud" as IconName,
+      statement: "Trabajo práctico en AWS, con la confiabilidad y el costo como parte del diseño.",
+      groups: [
+        { label: "Cómputo", items: ["Lambda", "EKS", "EC2", "ECR"] },
+        { label: "Entrega", items: ["API Gateway", "CloudFront", "Route 53", "Amplify", "S3"] },
+        { label: "Operación", items: ["CI/CD", "CloudWatch", "New Relic", "Sentry"] },
+        { label: "Criterio", items: ["Escalabilidad", "Confiabilidad", "Optimización de costos"] },
+      ],
+    },
+    {
+      label: "IA aplicada",
+      icon: "ai" as IconName,
+      statement: "LLMs y agentes en producción, con límites y validaciones que no dependen del modelo.",
+      groups: [
+        { label: "Modelos", items: ["OpenAI", "Anthropic", "Gemini", "Amazon Bedrock"] },
+        { label: "Construcción", items: ["Vercel AI SDK", "Tool calling", "MCP"] },
+        { label: "Control", items: ["Orquestación de agentes", "Validaciones deterministas", "Automatización"] },
+        { label: "Día a día", items: ["Claude Code", "Codex", "GitHub Copilot", "Subagentes para implementar, revisar y probar"] },
       ],
     },
   ],
@@ -291,49 +319,58 @@ const es = {
   },
   scope: [
     {
-      text: "Liderazgo de equipos: alineación de objetivos individuales, mentoría y coordinación con Producto, Diseño y Operaciones",
-      icon: "management" as IconName,
-    },
-    {
-      text: "Arquitectura del diagrama a producción, con diagnóstico de rendimiento y costos",
+      text: "Arquitectura del diagrama a producción, con decisiones pragmáticas sobre rendimiento, confiabilidad y costos",
       icon: "architecture" as IconName,
     },
-    { text: "Backend en Node.js, Go, Python o .NET: BFF, APIs y microservicios", icon: "server" as IconName },
     {
-      text: "IA en el equipo y en el producto: Gemini, OpenAI y Anthropic",
+      text: "Desarrollo práctico de punta a punta: frontend en React y Next.js, APIs, BFF y microservicios en Node.js y Go",
+      icon: "server" as IconName,
+    },
+    {
+      text: "Funciones con IA en el producto: agentes, herramientas y validaciones, a partir de un problema real del usuario",
       icon: "agent" as IconName,
     },
     {
-      text: "DX y divulgación: talleres de MCP, templates con skills y rules, revisión de PRs con IA y SDD con constitution",
+      text: "Liderazgo técnico de equipos: mentoría, objetivos claros y trabajo con clientes, Producto, Diseño y Operaciones",
+      icon: "management" as IconName,
+    },
+    {
+      text: "Prácticas de desarrollo con IA: talleres de MCP, templates, revisión de PRs y desarrollo guiado por especificaciones",
       icon: "dx" as IconName,
     },
   ],
   contact: {
     eyebrow: "Contacto",
-    heading: "Si el rol cruza liderazgo de equipos, arquitectura e IA, conversemos.",
+    heading: "Si el rol pide definir la arquitectura y también escribir el código, conversemos.",
   },
   diagram: {
-    aria: "Diagrama de arquitectura: Next.js con multi-zone conecta con un BFF en Node.js, que llama a microservicios en Go con sus datos y a modelos de IA conectados por MCP.",
-    caption: "Del storefront a los agentes: así se ve el trabajo hoy.",
-    nodes: [
-      { label: "Next.js", detail: "multi-zone" },
-      { label: "BFF Node.js", detail: "orquesta el storefront" },
-      { label: "Go", detail: "microservicios" },
-      { label: "LLMs", detail: "Gemini · OpenAI · Anthropic" },
-      { label: "Datos", detail: "PostgreSQL · Redis" },
-      { label: "MCP", detail: "agentes y herramientas" },
-    ],
+    aria: "Diagrama conceptual por capas. Los usuarios y el negocio llegan a aplicaciones web; las integraciones externas envían webhooks. Ambas pasan por un API gateway y BFF con autenticación y autorización. De ahí se llama a servicios de backend, que consultan datos y lanzan procesos asíncronos, y a agentes de IA, que ejecutan herramientas. Todo corre en la nube, con observabilidad, seguridad y confiabilidad transversales.",
+    caption: "El tipo de sistemas y arquitecturas que diseño y construyo. Es un modelo conceptual, no un único sistema en producción.",
+    cloud: "Cloud · AWS",
+    crossCutting: "Observabilidad · Seguridad · Confiabilidad",
+    legend: { sync: "Solicitud", async: "Asíncrono", agent: "Agente" },
+    nodes: {
+      users: { label: "Usuarios y negocio", detail: "requerimientos" },
+      web: { label: "Apps web", detail: "Next.js · React" },
+      integrations: { label: "Integraciones", detail: "pagos · identidad" },
+      gateway: { label: "API gateway · BFF", detail: "autenticación y autorización" },
+      services: { label: "Servicios", detail: "Node.js · Go" },
+      agents: { label: "Agentes de IA", detail: "orquestación" },
+      data: { label: "Datos", detail: "PostgreSQL · Redis" },
+      jobs: { label: "Procesos", detail: "Lambda · Python" },
+      tools: { label: "Tools", detail: "MCP · APIs" },
+    },
   },
   marqueeLabel: "Tecnologías",
 };
 
 const en = {
   meta: {
-    title: "Jorge Figueroa · Engineering leadership, architecture & speaker",
+    title: "Jorge Figueroa · Software Architect & Technical Lead",
     description:
-      "Portfolio of Jorge Figueroa. Engineering leadership and management, architecture, backend in Node.js, Go, Python, and .NET, AI adoption, and speaker at AWS Guatemala. More than 10 years in web products.",
+      "Portfolio of Jorge Figueroa, Software Architect & Technical Lead. More than 10 years designing and building products: frontend, distributed backend, AWS architecture, and applied AI.",
     ogLocale: "en_US",
-    ogTagline: "Team leadership, architecture, AI, and community",
+    ogTagline: "Software architecture · Engineering · Technical leadership",
   },
   ui: {
     skip: "Skip to content",
@@ -343,7 +380,6 @@ const en = {
     contact: "Contact",
     experienceAt: "Experience at",
     technologies: "Technologies",
-    current: "Current",
     copyEmail: "Copy email",
     copied: "Copied",
     themeToDark: "Switch to dark mode",
@@ -360,6 +396,7 @@ const en = {
   nav: [
     { href: "#experience", label: "Experience" },
     { href: "#projects", label: "Projects" },
+    { href: "#code", label: "Code" },
     { href: "#community", label: "Community" },
     { href: "#skills", label: "Skills" },
     { href: "#contact", label: "Contact" },
@@ -369,42 +406,46 @@ const en = {
     hero: "top",
     experience: "experience",
     projects: "projects",
+    code: "code",
     community: "community",
     skills: "skills",
     scope: "scope",
     contact: "contact",
   },
   profile: {
-    role: "Engineering leadership · Architecture · Speaker",
+    title: "Software Architect & Technical Lead",
+    tagline: "Software architecture · Engineering · Technical leadership",
     location: "Guatemala City, Guatemala",
     summary:
-      "More than 10 years in web products, with backend work in Node.js, Go, Python, and .NET. I lead teams aligning goals across product, design, and operations, define architecture, and drive AI adoption — sharing what I learn as a speaker and content creator.",
+      "I design, build, and scale software products, combining deep engineering expertise with product thinking and technical leadership.",
+    detail:
+      "Over the past 10+ years, I've built scalable frontend architectures, distributed backend systems, and cloud-native solutions on AWS, while bringing AI-powered capabilities into real products. I care about building the right product, making sound technical decisions, and exceeding expectations.",
     availability:
-      "Open to Engineering Management, technical leadership, systems architecture, and AI product roles.",
+      "Open to software architecture, technical leadership, senior backend and fullstack engineering, AI product, and Engineering Management roles.",
   },
   facts: [
     { label: "Track record", value: "10+ years" },
-    { label: "Leadership", value: "Teams and architecture" },
+    { label: "Leadership", value: "Squads of up to 12" },
     { label: "Community", value: "Speaker · AWS Guatemala" },
   ],
   experience: {
     title: "Experience",
-    intro: "From the interface to the whole system: architecture, the server, and AI adoption.",
+    intro: "What I designed, built, and led, and what changed as a result.",
   },
   jobs: [
     {
-      period: "Aug 2025 — Present",
+      period: "Aug 2025 — Nov 2026",
       role: "Technical lead",
       company: "Itti",
-      current: true,
       highlights: [
-        "I lead a headless ecommerce on Next.js with multi-zone. Architecture goes from the diagram to production.",
-        "The BFF runs on Node.js and the microservices on Go. I built serverless processes and scripts in Python. On what is already live, I diagnose performance and cost.",
-        "I work with a multidisciplinary team on quality, security, SEO, and visibility in generative search.",
-        "I research and share how the team can automate with MCP. I ran workshops on MCP as development tools (DevTools and Checkmarx), set up AI-assisted PR review, and configured templates with skills and rules. I work with spec-driven development (constitution and guides) and Claude Code day to day.",
-        "I integrated Gemini, OpenAI, and Anthropic models to extend what the product can do.",
+        "I designed and helped build a headless marketplace from scratch: Next.js multi-zone, a Node.js BFF, Go microservices, and AWS. The first version reached production in about five months.",
+        "I led a multidisciplinary squad of 12 and guided its work on quality, security, and technical SEO.",
+        "I integrated payment, logistics, and identity verification providers, and diagnosed failures, performance, and cost in production.",
+        "I cut database infrastructure costs by about 50% by moving only the workloads that justified it from DocumentDB to DynamoDB.",
+        "I helped design and build AI moderation for marketplace listings, in Python and AWS Lambda. It reduced manual operational work by about 80%.",
+        "I ran MCP workshops, set up AI-assisted PR review, and left templates with skills and rules so the team could work with spec-driven development.",
       ],
-      stack: ["Next.js", "Node.js", "Go", "Python", "MCP", "Claude Code"],
+      stack: ["Next.js", "Node.js", "Go", "Python", "AWS", "DynamoDB", "MCP"],
     },
     {
       period: "Apr 2021 — Aug 2025",
@@ -412,11 +453,12 @@ const en = {
       company: "Cliengo",
       trajectory: "Senior frontend, frontend architect, and solutions architect",
       highlights: [
-        "I defined the frontend architecture and drove microfrontends with Module Federation, so each team could ship to production without waiting on the rest.",
-        "I designed serverless solutions and brought AI into the product, so it could do more without concentrating everything in one system.",
-        "In Python I built serverless processes, scripts, and Flask microservices.",
+        "I proposed and helped drive the AI Copilot: I talked with sales and customers to understand the problem, then designed and built the LLM workflows. It helped generate subscription upgrades and paid add-on sales.",
+        "I designed serverless backends and API integrations with TypeScript, Node.js, AWS Lambda, and API Gateway. In Python I built serverless processes, scripts, and Flask microservices.",
+        "I led the progressive migration to microfrontends with Module Federation. Each squad could deploy on its own, and deployment frequency roughly doubled.",
+        "I was responsible for about eight engineers across several squads, working directly with the CTO, product, sales, and customers.",
       ],
-      stack: ["Module Federation", "Microfrontends", "Serverless", "Python", "Flask", "AI"],
+      stack: ["TypeScript", "Node.js", "AWS Lambda", "API Gateway", "Vercel AI SDK", "Module Federation", "Python"],
     },
     {
       period: "Oct 2020 — Apr 2021",
@@ -457,9 +499,9 @@ const en = {
     {
       title: "Headless ecommerce",
       icon: "commerce" as IconName,
-      context: "Itti · 2025 — Present",
+      context: "Itti · 2025 — 2026",
       summary:
-        "Storefront separated from the backend. Next.js with multi-zone, a Node.js BFF, and Go microservices. Architecture is defined in the diagram and held up in production, with performance and cost diagnosis.",
+        "Storefront separated from the backend. Next.js with multi-zone, a Node.js BFF, and Go microservices. I took the architecture from diagram to production and kept it healthy with performance and cost diagnosis.",
       stack: ["Next.js", "Multi-zone", "Node.js", "Go"],
     },
     {
@@ -487,6 +529,45 @@ const en = {
       stack: ["React", "Node.js", "Contentful"],
       href: "https://www.telus.com",
       hrefLabel: "See telus.com",
+    },
+  ],
+  codeSection: {
+    title: "Public code",
+    intro:
+      "Personal projects and technical demos you can read and run. They are not commercial production systems.",
+    problem: "Problem",
+    architecture: "Architecture",
+    decision: "Key decision",
+    repoLabel: "View on GitHub",
+    moreLabel: "More on GitHub",
+  },
+  repos: [
+    {
+      name: "quote-desk-mcp",
+      kind: "Personal project",
+      problem:
+        "A salesperson wants to ask an AI client why a quote is stuck and move it forward, without the AI seeing other people's data or bypassing approval.",
+      architecture:
+        "A stateless MCP server over HTTP in front of PostgreSQL. It exposes three narrow tools: search, read, and submit for approval.",
+      decision:
+        "The server enforces permissions, rules, and auditing, not the model's instructions. No tool can approve.",
+      note: "For local use, with fictional data.",
+      stack: ["TypeScript", "Node.js", "MCP", "PostgreSQL", "Docker"],
+      href: "https://github.com/JorgeFi18/quote-desk-mcp",
+    },
+    {
+      name: "aws-cd-chatbot-backend",
+      kind: "Talk demo",
+      problem:
+        "Show live, with little code, how to connect a real-time chat to an Amazon Bedrock agent.",
+      architecture:
+        "An Express server with Socket.IO that receives each message, invokes the Bedrock agent, and sends the answer back to the chat.",
+      decision:
+        "One session identifier ties the socket room to the agent session, and agent failures reach the user as a message.",
+      note: "",
+      stack: ["JavaScript", "Node.js", "Express", "Socket.IO", "Amazon Bedrock"],
+      href: "https://github.com/JorgeFi18/aws-cd-chatbot-backend",
+      talk: { id: "aws-2024" as TalkId, label: "See the talk" },
     },
   ],
   communitySection: {
@@ -541,69 +622,53 @@ const en = {
   ],
   skillsSection: {
     title: "Skills",
-    intro:
-      "Architecture, the server, AI, team leadership, and the way the product gets built.",
+    intro: "Four areas that complement each other. In each one, the main tools come first.",
   },
   skillGroups: [
     {
-      label: "Architecture",
-      icon: "architecture" as IconName,
-      items: ["From diagram to production", "Performance", "Cost", "Distributed systems"],
-    },
-    {
-      label: "Server",
-      icon: "server" as IconName,
-      items: [
-        "Node.js",
-        "Express",
-        "Go",
-        "Python",
-        "FastAPI",
-        "Django",
-        "Flask",
-        ".NET",
-        "ASP.NET Core",
-        "Entity Framework",
-        "Microservices",
-      ],
-    },
-    {
-      label: "AI",
-      icon: "ai" as IconName,
-      items: ["Gemini", "OpenAI", "Anthropic", "Claude Code", "SDD"],
-    },
-    {
-      label: "DX",
-      icon: "dx" as IconName,
-      items: ["MCP", "Claude Code", "Templates", "Guides for agentic applications"],
-    },
-    {
-      label: "Frontend",
+      label: "Frontend engineering",
       icon: "frontend" as IconName,
-      items: ["React", "Next.js", "TypeScript", "Vue", "Angular"],
-    },
-    {
-      label: "Data and cloud",
-      icon: "data" as IconName,
-      items: [
-        "PostgreSQL",
-        "MySQL",
-        "MongoDB",
-        "Redis",
-        "AWS Amplify",
-        "Lambda",
-        "S3",
-        "Azure (databases)",
+      statement: "Architectures several teams can grow, with attention to the people using the product.",
+      groups: [
+        { label: "Core", items: ["React", "Next.js", "TypeScript"] },
+        { label: "Also", items: ["Vue", "Angular"] },
+        { label: "Architecture", items: ["Microfrontends", "Module Federation", "Next.js multi-zone"] },
+        { label: "Products", items: ["Headless e-commerce", "CMS", "Dashboards", "Back-office", "Onboarding and KYC"] },
+        { label: "Quality", items: ["Design systems", "Accessibility", "Performance", "Technical SEO"] },
       ],
     },
     {
-      label: "Management and leadership",
-      icon: "management" as IconName,
-      items: [
-        "Team leadership",
-        "Individual goal alignment",
-        "Mentoring and career growth",
-        "Cross-functional coordination (Product, Design, Operations)",
+      label: "Backend engineering",
+      icon: "server" as IconName,
+      statement: "APIs and services that are easy to follow, integrate, and diagnose when something fails.",
+      groups: [
+        { label: "Core", items: ["Node.js", "TypeScript", "Go"] },
+        { label: "Serverless jobs", items: ["Python"] },
+        { label: "Architecture", items: ["REST APIs", "BFF", "Microservices", "Distributed systems"] },
+        { label: "Integration", items: ["Authentication and authorization", "Webhooks", "Async workflows", "Failure handling"] },
+        { label: "Data", items: ["PostgreSQL", "MongoDB", "DynamoDB", "DocumentDB", "Redis"] },
+      ],
+    },
+    {
+      label: "Cloud architecture",
+      icon: "cloud" as IconName,
+      statement: "Hands-on AWS work, with reliability and cost as part of the design.",
+      groups: [
+        { label: "Compute", items: ["Lambda", "EKS", "EC2", "ECR"] },
+        { label: "Delivery", items: ["API Gateway", "CloudFront", "Route 53", "Amplify", "S3"] },
+        { label: "Operations", items: ["CI/CD", "CloudWatch", "New Relic", "Sentry"] },
+        { label: "Focus", items: ["Scalability", "Reliability", "Cost optimization"] },
+      ],
+    },
+    {
+      label: "Applied AI",
+      icon: "ai" as IconName,
+      statement: "LLMs and agents in production, with limits and validations that don't depend on the model.",
+      groups: [
+        { label: "Models", items: ["OpenAI", "Anthropic", "Gemini", "Amazon Bedrock"] },
+        { label: "Building", items: ["Vercel AI SDK", "Tool calling", "MCP"] },
+        { label: "Control", items: ["Agent orchestration", "Deterministic validations", "Automation"] },
+        { label: "Day to day", items: ["Claude Code", "Codex", "GitHub Copilot", "Subagents for implementation, review, and testing"] },
       ],
     },
   ],
@@ -613,38 +678,47 @@ const en = {
   },
   scope: [
     {
-      text: "Team leadership: aligning individual goals, mentoring, and coordinating across Product, Design, and Operations",
-      icon: "management" as IconName,
-    },
-    {
-      text: "Architecture from diagram to production, with performance and cost diagnosis",
+      text: "Architecture from diagram to production, with pragmatic decisions on performance, reliability, and cost",
       icon: "architecture" as IconName,
     },
-    { text: "Backend in Node.js, Go, Python, or .NET: BFF, APIs, and microservices", icon: "server" as IconName },
     {
-      text: "AI in the team and in the product: Gemini, OpenAI, and Anthropic",
+      text: "Hands-on development end to end: frontend in React and Next.js, and APIs, BFFs, and microservices in Node.js and Go",
+      icon: "server" as IconName,
+    },
+    {
+      text: "AI features in the product: agents, tools, and validations, starting from a real user problem",
       icon: "agent" as IconName,
     },
     {
-      text: "DX and enablement: MCP workshops, templates with skills and rules, AI-assisted PR review, and SDD with a constitution",
+      text: "Technical leadership: mentoring, clear goals, and working with customers, Product, Design, and Operations",
+      icon: "management" as IconName,
+    },
+    {
+      text: "AI-assisted development practices: MCP workshops, templates, PR review, and spec-driven development",
       icon: "dx" as IconName,
     },
   ],
   contact: {
     eyebrow: "Contact",
-    heading: "If the role spans team leadership, architecture, and AI, let's talk.",
+    heading: "If the role means shaping the architecture and writing the code too, let's talk.",
   },
   diagram: {
-    aria: "Architecture diagram: Next.js with multi-zone connects to a Node.js BFF, which calls Go microservices and their data, and AI models connected through MCP.",
-    caption: "From the storefront to the agents: this is what the work looks like today.",
-    nodes: [
-      { label: "Next.js", detail: "multi-zone" },
-      { label: "BFF Node.js", detail: "orchestrates the storefront" },
-      { label: "Go", detail: "microservices" },
-      { label: "LLMs", detail: "Gemini · OpenAI · Anthropic" },
-      { label: "Data", detail: "PostgreSQL · Redis" },
-      { label: "MCP", detail: "agents and tools" },
-    ],
+    aria: "Conceptual layered diagram. Users and the business reach web applications; external integrations send webhooks. Both go through an API gateway and BFF with authentication and authorization. From there, calls go to backend services, which read data and start async jobs, and to AI agents, which run tools. Everything runs in the cloud, with observability, security, and reliability across all layers.",
+    caption: "The kinds of systems and architectures I design and build. It is a conceptual model, not a single production system.",
+    cloud: "Cloud · AWS",
+    crossCutting: "Observability · Security · Reliability",
+    legend: { sync: "Request", async: "Async", agent: "Agent" },
+    nodes: {
+      users: { label: "Users and business", detail: "requirements" },
+      web: { label: "Web apps", detail: "Next.js · React" },
+      integrations: { label: "Integrations", detail: "payments · identity" },
+      gateway: { label: "API gateway · BFF", detail: "authentication and authorization" },
+      services: { label: "Services", detail: "Node.js · Go" },
+      agents: { label: "AI agents", detail: "orchestration" },
+      data: { label: "Data", detail: "PostgreSQL · Redis" },
+      jobs: { label: "Jobs", detail: "Lambda · Python" },
+      tools: { label: "Tools", detail: "MCP · APIs" },
+    },
   },
   marqueeLabel: "Technologies",
 } satisfies typeof es;

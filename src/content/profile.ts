@@ -18,7 +18,7 @@ export type IconName =
   | "agent"
   | "dx"
   | "frontend"
-  | "data"
+  | "cloud"
   | "commerce"
   | "layers"
   | "chart"
@@ -33,21 +33,24 @@ export const companies = [
 ];
 
 export const stackStrip = [
+  "TypeScript",
+  "React",
   "Next.js",
   "Node.js",
   "Go",
   "Python",
-  ".NET",
-  "Gemini",
+  "AWS Lambda",
+  "API Gateway",
+  "EKS",
+  "PostgreSQL",
+  "DynamoDB",
+  "Redis",
+  "Module Federation",
+  "MCP",
   "OpenAI",
   "Anthropic",
-  "MCP",
-  "React",
-  "TypeScript",
-  "Module Federation",
-  "PostgreSQL",
-  "Redis",
-  "AWS Lambda",
+  "Gemini",
+  "Amazon Bedrock",
 ];
 
 export type ContactLink = {
@@ -88,10 +91,12 @@ export function personJsonLd(locale: Locale) {
     "@context": "https://schema.org",
     "@type": "Person",
     name: profile.name,
-    jobTitle: copy.profile.role,
+    jobTitle: copy.profile.title,
     description: copy.profile.summary,
     inLanguage: locale,
-    knowsAbout: copy.skillGroups.flatMap((group) => group.items),
+    knowsAbout: [
+      ...new Set(copy.skillGroups.flatMap((pillar) => pillar.groups.flatMap((group) => group.items))),
+    ],
     ...(profile.email ? { email: profile.email } : {}),
     ...((copy.profile.location || profile.location) ? { homeLocation: copy.profile.location || profile.location } : {}),
     ...(sameAs.length > 0 ? { sameAs } : {}),

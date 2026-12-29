@@ -1,7 +1,7 @@
 import {
   Bot,
   ChartColumn,
-  Database,
+  Cloud,
   Layers,
   Network,
   PanelsTopLeft,
@@ -21,7 +21,7 @@ export const icons: Record<IconName, LucideIcon> = {
   agent: Bot,
   dx: Workflow,
   frontend: PanelsTopLeft,
-  data: Database,
+  cloud: Cloud,
   commerce: ShoppingBag,
   layers: Layers,
   chart: ChartColumn,
