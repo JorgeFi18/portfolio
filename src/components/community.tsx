@@ -14,7 +14,7 @@ export function Community({ copy }: { copy: Copy }) {
         {copy.talks.map((talk) => {
           const media = talkMedia[talk.id];
           return (
-            <article key={talk.id} data-reveal className="border border-line p-5 md:p-8">
+            <article key={talk.id} id={talk.id} data-reveal className="scroll-mt-28 border border-line p-5 md:p-8">
               <div className="grid gap-8 md:grid-cols-[minmax(0,18rem)_minmax(0,1fr)] md:items-start">
                 <Image
                   src={media.banner}

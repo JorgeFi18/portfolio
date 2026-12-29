@@ -71,7 +71,7 @@ export function Contact({ copy }: { copy: Copy }) {
             <span className="px-2" aria-hidden="true">
               ·
             </span>
-            {copy.profile.role}
+            {copy.profile.title}
           </p>
           {copy.profile.location ? (
             <p className="inline-flex items-center gap-2">

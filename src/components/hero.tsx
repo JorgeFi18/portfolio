@@ -30,7 +30,7 @@ export function Hero({ copy }: { copy: Copy }) {
         <div>
           <span className="intro-bar mb-8 block h-0.5 w-10 bg-accent" style={delay(50)} aria-hidden="true" />
           <p className="intro text-sm font-medium tracking-[0.18em] text-ink uppercase" style={delay(120)}>
-            {copy.profile.role}
+            {copy.profile.tagline}
           </p>
           <h1 className="mt-4 font-serif text-[clamp(3.4rem,8vw,6.4rem)] leading-[0.92] tracking-[-0.03em] text-ink">
             <span className="intro-line">
@@ -42,6 +42,9 @@ export function Hero({ copy }: { copy: Copy }) {
           </h1>
           <p className="intro mt-8 max-w-xl text-xl leading-relaxed text-ink md:text-2xl" style={delay(520)}>
             {copy.profile.summary}
+          </p>
+          <p className="intro mt-5 max-w-xl text-lg leading-relaxed text-muted" style={delay(560)}>
+            {copy.profile.detail}
           </p>
           {(copy.profile.location || profile.location) ? (
             <p className="intro mt-4 text-muted" style={delay(600)}>

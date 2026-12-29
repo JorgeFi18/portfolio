@@ -25,7 +25,7 @@ export function Header({ copy, locale }: { copy: Copy; locale: Locale }) {
             </a>
           </div>
           <div className="flex items-center gap-2.5 sm:gap-5">
-            <nav aria-label={copy.ui.navLabel} className="hidden gap-x-5 sm:flex">
+            <nav aria-label={copy.ui.navLabel} className="hidden gap-x-4 md:flex lg:gap-x-5">
               <NavLinks copy={copy} />
             </nav>
             <LanguageSwitch
